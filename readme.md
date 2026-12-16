@@ -1,16 +1,22 @@
 # Khaldoun Alhanawi
 
-Software engineer with expertise in low-level systems programming, design thinking, and software architecture. Passionate about building robust, scalable systems with clean code and thoughtful user experiences. Built a strong foundation in systems programming through the 42 Berlin curriculum, developing efficient algorithms and systems-level software. Currently deepening web development knowledge, working with AI integrations and building expertise across frontend and backend technologies.
+Software engineer with expertise in low-level systems programming, machine learning, and design-focused software architecture. Built a strong foundation in systems programming, writing efficient algorithms and systems-level software in C and C++. Trained in agentic machine learning engineering, working with ML and deep learning models, LLMs, RAG, and multi-agent AI systems, backed by advanced Python skills and hands-on experience with Python libraries across the machine learning and AI stack. Currently combining both to build full-stack, AI-powered applications with clean architecture and thoughtful user experiences.
 
-**Systems Engineer | Full-Stack Developer | Design-Focused Software Architect**
+**Low-Level Systems Programmer (C/C++) | Agentic AI & ML Engineer | Design-Focused Full-Stack Developer**
 
 ---
 
 ## 🛠 Technical Skillset
 
-💻 **Core** — C, C++, Bash/Shell, Python, Linux
+💻 **Core** — C, C++, Python (advanced), Bash/Shell, Linux
 
-🌐 **Web** — HTML5, CSS3, JavaScript, Frontend & Backend Development
+🤖 **AI Stack** — Pydantic AI, OpenAI Agents SDK, Anthropic SDK, RAG, multi-agent systems, ChromaDB, SQLite, DuckDB
+
+🧠 **Machine Learning** — scikit-learn, Keras, supervised learning, deep learning, model evaluation
+
+📊 **Data Processing** — pandas, NumPy, Matplotlib, Seaborn, Jupyter
+
+🌐 **Web** — HTML5, CSS3, JavaScript, FastAPI, Streamlit, Frontend & Backend Development
 
 🧰 **Tools** — Git, Make, Docker, GDB, Valgrind, AddressSanitizer, MiniLibX
 
@@ -18,7 +24,16 @@ Software engineer with expertise in low-level systems programming, design thinki
 
 ---
 
-## 📚 Selected Projects
+## 🤖 AI & Machine Learning Projects
+
+| Project | Focus | Repository |
+|---------|-------|-----------|
+| **WebComply EU** *(in development)* | AI-assisted tool that checks website cookie-consent banners against EU rules (GDPR, ePrivacy) | [WebComply_EU](https://github.com/khaldounalhanawi/WebComply_EU) |
+| **FloraVision** | Flower classifier built with transfer learning (MobileNetV2, Keras) from 100 photos per class, with model comparison, error analysis and a **Streamlit** app | [FloraVision](https://github.com/khaldounalhanawi/FloraVision) |
+
+---
+
+## 📚 Systems Projects (C/C++)
 
 | Project | Focus | Repository |
 |---------|-------|-----------|
@@ -47,13 +62,22 @@ Additional curriculum projects, exercises, and experiments available in reposito
 - **Thoughtful Architecture**: Modular designs with intentional separation of concerns and scalability in mind
 - **Memory Excellence**: Disciplined, explicit memory management with clear ownership and lifecycle control
 - **Quality First**: Rigorous testing, systematic debugging, and performance mindfulness
+- **Evidence-Based AI**: Models and agents judged on held-out data, failure cases studied, and the simplest solution that works preferred
 - **Clean Code Practice**: Consistent style, meaningful naming, and maintainable structures
 - **User-Centric Thinking**: Technical decisions informed by design principles and user needs
 - **Knowledge Sharing**: Clear documentation, well-structured commits, and collaborative mindset
 
 ---
 
-## 🎓 About 42 Berlin
+## 🎓 Education
+
+### Agentic Machine Learning Engineering — neuefische
+
+Intensive, full-time engineering program covering **supervised learning**, **deep learning**, **LLMs and RAG**, **stateful agent workflows**, and **multi-agent orchestration**, with a focus on evaluation and AI governance. Each stage was built around hands-on projects, ending with a capstone.
+
+[Learn more about the program](https://www.neuefische.de/en/bootcamp/agentic-machine-learning-engineering)
+
+### 42 Berlin
 
 Project-intensive software engineering curriculum emphasizing **low-level C systems programming**, **object-oriented C++**, and **Unix/Linux development** fundamentals.
 
