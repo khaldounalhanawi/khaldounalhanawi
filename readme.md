@@ -12,7 +12,7 @@ Software engineer with expertise in low-level systems programming, machine learn
 
 🤖 **AI Stack** — Pydantic AI, OpenAI Agents SDK, Anthropic SDK, RAG, multi-agent systems, ChromaDB, SQLite, DuckDB
 
-🧠 **Machine Learning** — scikit-learn, Keras, supervised learning, deep learning, model evaluation
+🧠 **Machine Learning** — scikit-learn, Keras, XGBoost, CatBoost, Optuna, supervised learning, ensemble methods, deep learning, model evaluation
 
 📊 **Data Processing** — pandas, NumPy, Matplotlib, Seaborn, Jupyter
 
@@ -29,7 +29,8 @@ Software engineer with expertise in low-level systems programming, machine learn
 | Project | Focus | Repository |
 |---------|-------|-----------|
 | **WebComply EU** *(in development)* | AI-assisted tool that checks website cookie-consent banners against EU rules (GDPR, ePrivacy) | [WebComply_EU](https://github.com/khaldounalhanawi/WebComply_EU) |
-| **FloraVision** | Flower classifier built with transfer learning (MobileNetV2, Keras) from 100 photos per class, with model comparison, error analysis and a **Streamlit** app | [FloraVision](https://github.com/khaldounalhanawi/FloraVision) |
+| **FloraVision** | Transfer learning model (MobileNetV2, Keras) that classifies flower species, trained on only 100 photos per class, with model comparison, error analysis and a **Streamlit** app | [FloraVision](https://github.com/khaldounalhanawi/FloraVision) |
+| **Fleet Planner** | Supervised regression model that predicts hourly bike-share demand in Washington, D.C. from calendar and weather data, using **XGBoost**/**CatBoost** ensembles tuned with **Optuna** and stacked (test R² 0.963), benchmarked against baselines and linear models, with error analysis | [FleetPlanner](https://github.com/khaldounalhanawi/FleetPlanner) |
 
 ---
 
